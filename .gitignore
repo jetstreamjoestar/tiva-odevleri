@@ -1,0 +1,11 @@
+# CCS
+Debug/
+Release/
+.launches/
+.settings/
+
+# SharpDevelop / C#
+bin/
+obj/
+*.user
+*.suo
