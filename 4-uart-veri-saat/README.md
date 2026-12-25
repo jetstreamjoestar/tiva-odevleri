@@ -20,6 +20,7 @@ Bağlantı ayarı 9600 baud, 8 veri biti, eşlik yok, 1 stop bitidir. Tiva gelen
 | `*Ahmet\n` | Metin, en çok 16 karakter | `\n` gelince |
 
 ```mermaid
+%%{init: {"sequence": {"mirrorActors": false}}}%%
 sequenceDiagram
     participant PC as Bilgisayar
     participant T as Tiva
