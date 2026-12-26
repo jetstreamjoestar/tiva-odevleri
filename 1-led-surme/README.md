@@ -15,6 +15,12 @@ Kartın üzerindeki kırmızı LED yanıp söner. SW1 yanma ve sönme süresini 
 
 Başlangıç süresi 500 ms'dir.
 
+## Gerçek devre
+
+<img src="devre.jpg" alt="Kırmızı LED yanarken Tiva C LaunchPad" width="500">
+
+Kırmızı LED yanarken çekildi. Karta bağlı kablolar sonraki ödevlerdeki devreye ait, bu ödevde kullanılmıyor.
+
 ## Kod nasıl çalışıyor: [`main.c`](main.c)
 
 ```c
