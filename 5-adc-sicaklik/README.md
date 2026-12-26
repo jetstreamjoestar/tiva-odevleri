@@ -18,6 +18,14 @@ Bacak sırası, sensörün düz yüzü size bakarken soldan sağadır. **+Vs ile
 
 LCD bağlantısı [2. ödevle](../2-lcd-isim-numara/README.md#bağlantı) aynıdır.
 
+**LM35'in GND'si ayrı kabloyla doğrudan karta gitmelidir.** Arka ışıkla aynı GND kablosunu paylaşınca sıcaklık yaklaşık 40 °C okundu, arka ışık kapatılınca 26 °C'ye indi. Arka ışığın akımı ortak kabloda küçük bir gerilim oluşturur, LM35 de her 10 mV'u 1 °C gösterir.
+
+## Gerçek devre
+
+<img src="devre.jpg" alt="Aynı sıcaklık LCD'de ve C# formunda" width="400">
+
+LCD ve form aynı anda 27.9 °C gösteriyor.
+
 ## Ölçüm nasıl yapılıyor
 
 ```mermaid
