@@ -10,6 +10,12 @@ Timer0 her saniye bir kesme üretir. Saat bu kesmede ilerler ve LCD'nin üst sat
 
 LCD bağlantısı [2. ödevle](../2-lcd-isim-numara/README.md#bağlantı) aynıdır. Mavi LED ve SW1 kartın üzerindedir.
 
+## Gerçek devre
+
+<img src="devre.jpg" alt="LCD'de çalışan saat ve yanan mavi LED" width="400">
+
+Saat 45. saniyedeyken çekildi. Karttaki mavi LED de yanıyor.
+
 ## Kod nasıl çalışıyor: [`main.c`](main.c)
 
 ```mermaid
