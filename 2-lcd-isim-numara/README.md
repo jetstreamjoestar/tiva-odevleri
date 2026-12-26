@@ -18,7 +18,14 @@
 | 6 E | PB1 | LCD veriyi bu pinin düşen kenarında okur |
 | 7-10 D0-D3 | Boş | 4 bit modda kullanılmaz |
 | 11-14 D4-D7 | PB4-PB7 | Veri |
-| 15 A, 16 K | +5V, GND | Arka ışık |
+| 15 A | Direnç (R) üzerinden +5V | Arka ışık |
+| 16 K | GND | Arka ışık |
+
+## Gerçek devre
+
+<img src="devre.jpg" alt="LCD'de isim ve numara" width="500">
+
+İsim ve numara ekrandayken çekildi. Sağdaki pot ekran kontrastını ayarlar.
 
 ## Kod nasıl çalışıyor: [`main.c`](main.c)
 
