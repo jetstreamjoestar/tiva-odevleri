@@ -10,6 +10,12 @@ SharpDevelop'ta yazılan C# formu, Tiva'ya seri porttan iki şey gönderir: bilg
 
 LCD bağlantısı [2. ödevle](../2-lcd-isim-numara/README.md#bağlantı) aynıdır. UART0, kartın USB kablosundan bilgisayara sanal COM port olarak gelir. Ayrı bir seri kablo gerekmez.
 
+## Gerçek devre
+
+<img src="devre.jpg" alt="Formdan gönderilen saat ve metin LCD'de" width="400">
+
+Formdan gönderilen metin LCD'nin alt satırında. Saat 14:04:59'da gönderildi, Tiva oradan saymaya devam ediyor.
+
 ## Haberleşme kuralı
 
 Bağlantı ayarı 9600 baud, 8 veri biti, eşlik yok, 1 stop bitidir. Tiva gelen verinin ne olduğunu ilk karakterden anlar:
